@@ -6,7 +6,7 @@
     "test": "sentry-test --watch --config jest.config.mjs"
   },
   "dependencies": {
-    "@amplitude/analytics-browser": "^1.5.3",
+    "@amplitude/analytics-browser": "^2.52.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.0",
     "@js-temporal/polyfill": "0.5.1",
